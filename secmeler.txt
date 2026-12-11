@@ -6,3 +6,7 @@
 2026-12-11 | söz | Dostoyevski, Karamazov Kardeşler | Cehennem nedir? Bence, artık sevememenin acısıdır
 2026-12-11 | şiir | Ahmet Haşim, Merdiven | Ağır ağır çıkacaksın bu merdivenlerden
 2026-12-11 | bilgi | Tarihte bugün, Apollo 17 Ay'a indi 1972 | On bir Aralık bin dokuz yüz yetmiş ikide
+2026-12-12 | söz | Tolstoy, Anna Karenina | Bütün mutlu aileler birbirine benzer
+2026-12-12 | söz | Albert Camus, Tipasa'ya Dönüş | Kışın ortasında, sonunda içimde yenilmez bir yaz
+2026-12-12 | şiir | Yunus Emre, Hak Cihana Doludur | Hak cihana doludur, Kimseler Hakk'ı bilmez
+2026-12-12 | bilgi | Tarihte bugün, Marconi ilk Atlantik ötesi telsiz sinyali 1901 | On iki Aralık bin dokuz yüz birde
