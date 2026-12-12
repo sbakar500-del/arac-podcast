@@ -10,3 +10,7 @@
 2026-12-12 | söz | Albert Camus, Tipasa'ya Dönüş | Kışın ortasında, sonunda içimde yenilmez bir yaz
 2026-12-12 | şiir | Yunus Emre, Hak Cihana Doludur | Hak cihana doludur, Kimseler Hakk'ı bilmez
 2026-12-12 | bilgi | Tarihte bugün, Marconi ilk Atlantik ötesi telsiz sinyali 1901 | On iki Aralık bin dokuz yüz birde
+2026-12-13 | söz | Erich Fromm, Sevme Sanatı | Olgunlaşmamış sevgi der ki
+2026-12-13 | söz | Carl Jung, Simya Çalışmaları | İnsan ışıklı figürler hayal ederek aydınlanmaz
+2026-12-13 | şiir | Cahit Sıtkı Tarancı, Otuz Beş Yaş | Yaş otuz beş! Yolun yarısı eder
+2026-12-13 | bilgi | Tarihte bugün, Abel Tasman Yeni Zelanda'yı gördü 1642 | Tam üç yüz seksen dört yıl önce
