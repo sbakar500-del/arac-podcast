@@ -18,3 +18,7 @@
 2026-12-14 | söz | Sabahattin Ali, Kürk Mantolu Madonna | Hayat ve zaruretler insana birçok şeyler öğretir
 2026-12-14 | şiir | Orhan Veli Kanık, Anlatamıyorum | Ağlasam sesimi duyar mısınız
 2026-12-14 | bilgi | Tarihte bugün, Amundsen Güney Kutbu'na ulaştı 1911 | On dört Aralık bin dokuz yüz on birde
+2026-12-15 | söz | Epiktetos, Enkiridion | İnsanları rahatsız eden şeylerin kendisi değil
+2026-12-15 | söz | Rainer Maria Rilke, Genç Bir Şaire Mektuplar | Kalbinde çözülmemiş ne varsa ona karşı sabırlı ol
+2026-12-15 | şiir | Ömer Hayyam, Rubailer (Fitzgerald çevirisinden) | Yazan parmak yazar, yazdı mı da geçer gider
+2026-12-15 | bilgi | Tarihte bugün, Zamenhof doğdu 1859 | Bundan tam yüz altmış yedi yıl önce
