@@ -22,3 +22,7 @@
 2026-12-15 | söz | Rainer Maria Rilke, Genç Bir Şaire Mektuplar | Kalbinde çözülmemiş ne varsa ona karşı sabırlı ol
 2026-12-15 | şiir | Ömer Hayyam, Rubailer (Fitzgerald çevirisinden) | Yazan parmak yazar, yazdı mı da geçer gider
 2026-12-15 | bilgi | Tarihte bugün, Zamenhof doğdu 1859 | Bundan tam yüz altmış yedi yıl önce
+2026-12-16 | söz | Sait Faik, Son Kuşlar - Haritada Bir Nokta | Yazmasam deli olacaktım
+2026-12-16 | söz | Søren Kierkegaard, Günlükler | Hayat ancak geriye bakarak anlaşılır
+2026-12-16 | şiir | Namık Kemal, Hürriyet Kasidesi | Ne efsûnkâr imişsin âh ey didâr-ı hürriyet
+2026-12-16 | bilgi | Tarihte bugün, Boston Çay Partisi 1773 | On altı Aralık bin yedi yüz yetmiş üçte
