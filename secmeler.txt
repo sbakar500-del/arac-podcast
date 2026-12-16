@@ -26,3 +26,7 @@
 2026-12-16 | söz | Søren Kierkegaard, Günlükler | Hayat ancak geriye bakarak anlaşılır
 2026-12-16 | şiir | Namık Kemal, Hürriyet Kasidesi | Ne efsûnkâr imişsin âh ey didâr-ı hürriyet
 2026-12-16 | bilgi | Tarihte bugün, Boston Çay Partisi 1773 | On altı Aralık bin yedi yüz yetmiş üçte
+2026-12-17 | söz | Yusuf Atılgan, Aylak Adam | Dünyada hepimiz sallantılı, korkuluksuz bir köprüde
+2026-12-17 | söz | Blaise Pascal, Düşünceler (Metin Karabaşoğlu çevirisi) | Kalbin öyle sebepleri vardır ki
+2026-12-17 | şiir | Attila İlhan, Ben Sana Mecburum | Ben sana mecburum bilemezsin
+2026-12-17 | bilgi | Tarihte bugün, Mevlana'nın vefatı ve Şeb-i Arus 1273 | Bugün on yedi Aralık, Mevlana'nın vefat
