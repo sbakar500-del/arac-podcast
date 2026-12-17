@@ -30,3 +30,7 @@
 2026-12-17 | söz | Blaise Pascal, Düşünceler (Metin Karabaşoğlu çevirisi) | Kalbin öyle sebepleri vardır ki
 2026-12-17 | şiir | Attila İlhan, Ben Sana Mecburum | Ben sana mecburum bilemezsin
 2026-12-17 | bilgi | Tarihte bugün, Mevlana'nın vefatı ve Şeb-i Arus 1273 | Bugün on yedi Aralık, Mevlana'nın vefat
+2026-12-18 | söz | Oğuz Atay, Tutunamayanlar | Kötü bir resim asarım korkusuyla hiç resim asmadım
+2026-12-18 | söz | Carl Rogers, Kişi Olmak Üzerine (kendi çevirimiz) | İşin tuhaf paradoksu şu: kendimi olduğum gibi kabul ettiğimde
+2026-12-18 | şiir | Necip Fazıl Kısakürek, Kaldırımlar | Sokaktayım, kimsesiz bir sokak ortasında
+2026-12-18 | bilgi | Tarihte bugün, Fındıkkıran balesinin ilk gösterimi 1892 | Bundan tam yüz otuz dört yıl önce
