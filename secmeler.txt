@@ -38,3 +38,7 @@
 2026-12-19 | söz | Dostoyevski, Suç ve Ceza (kendi çevirimiz) | Acı ve ıstırap, geniş bir zekâ ve derin bir yürek
 2026-12-19 | şiir | Karacaoğlan, Elif | İncecikten bir kar yağar, Tozar Elif Elif diye
 2026-12-19 | bilgi | Tarihte bugün, Dickens'ın Bir Noel Şarkısı yayımlandı 1843 | Bundan tam yüz seksen üç yıl önce
+2026-12-20 | söz | Hermann Hesse, Siddhartha (kendi çevirimiz) | Yazmak iyidir, düşünmek daha iyidir
+2026-12-20 | söz | Seneca, Lucilius'a Mektuplar 13. mektup (kendi çevirimiz) | Bizi korkutan şeyler, ezen şeylerden daha çoktur
+2026-12-20 | şiir | Yunus Emre, Söz Ola Kese Savaşı | Keleci bilen kişinin yüzünü ağ ede bir söz
+2026-12-20 | bilgi | Tarihte bugün, EBR-I nükleer enerjiden ilk elektrik 1951 | Bin dokuz yüz elli birde bugün
