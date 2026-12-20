@@ -42,3 +42,7 @@
 2026-12-20 | söz | Seneca, Lucilius'a Mektuplar 13. mektup (kendi çevirimiz) | Bizi korkutan şeyler, ezen şeylerden daha çoktur
 2026-12-20 | şiir | Yunus Emre, Söz Ola Kese Savaşı | Keleci bilen kişinin yüzünü ağ ede bir söz
 2026-12-20 | bilgi | Tarihte bugün, EBR-I nükleer enerjiden ilk elektrik 1951 | Bin dokuz yüz elli birde bugün
+2026-12-21 | söz | Albert Camus, Sisifos Söyleni (kendi çevirimiz) | Doruklara doğru verilen mücadelenin kendisi bile
+2026-12-21 | söz | Lev Tolstoy, Savaş ve Barış (kendi çevirimiz) | İnan bana, sabırla zamandan daha güçlü bir şey yoktur
+2026-12-21 | şiir | Ahmet Muhip Dıranas, Kar | Kardır yağan üstümüze geceden
+2026-12-21 | bilgi | Tarihte bugün, ilk modern çapraz bulmaca New York World 1913 | Bin dokuz yüz on üçte bugün
