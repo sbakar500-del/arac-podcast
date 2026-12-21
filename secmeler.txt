@@ -46,3 +46,7 @@
 2026-12-21 | söz | Lev Tolstoy, Savaş ve Barış (kendi çevirimiz) | İnan bana, sabırla zamandan daha güçlü bir şey yoktur
 2026-12-21 | şiir | Ahmet Muhip Dıranas, Kar | Kardır yağan üstümüze geceden
 2026-12-21 | bilgi | Tarihte bugün, ilk modern çapraz bulmaca New York World 1913 | Bin dokuz yüz on üçte bugün
+2026-12-22 | söz | Viktor Frankl, İnsanın Anlam Arayışı (kendi çevirimiz) | Bir durumu artık değiştiremediğimizde, kendimizi değiştirmeye
+2026-12-22 | söz | Halil Cibran, Ermiş - Acı Üzerine (kendi çevirimiz) | Acın, anlayışını saran kabuğun kırılmasıdır
+2026-12-22 | şiir | Ahmet Haşim, Bir Günün Sonunda Arzu | Altın kulelerden yine kuşlar, Tekrarını ömrün eder ilân
+2026-12-22 | bilgi | Tarihte bugün, Röntgen eşinin elinin ilk insan röntgenini çekti 1895 | Tam yüz otuz bir yıl önce
