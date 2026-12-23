@@ -54,3 +54,7 @@
 2026-12-23 | söz | Michel de Montaigne, Denemeler - Yalnızlık Üzerine (kendi çevirimiz) | Dünyadaki en büyük şey, kendine ait olmayı bilmektir
 2026-12-23 | şiir | Tevfik Fikret, Han-ı Yağma | Bu sofracık, efendiler, ki iltikama muntazır
 2026-12-23 | bilgi | Tarihte bugün, Tokyo Kulesi açıldı 1958 | Tam altmış sekiz yıl önce, yirmi üç Aralık
+2026-12-24 | söz | Franz Kafka, Zürau Aforizmaları (kendi çevirimiz) | Bir kafes, bir kuş aramaya çıktı
+2026-12-24 | söz | Carl Gustav Jung, Anılar, Düşler, Düşünceler (kendi çevirimiz) | Yalnızlık, insanın etrafında kimse olmamasından gelmez
+2026-12-24 | şiir | Özdemir Asaf, Lavinia | Sana gitme demeyeceğim, Üşüyorsun ceketimi al
+2026-12-24 | bilgi | Tarihte bugün, Apollo 8 Dünya'nın Doğuşu fotoğrafı 1968 | Bin dokuz yüz altmış sekizde, yirmi dört Aralık'ta
