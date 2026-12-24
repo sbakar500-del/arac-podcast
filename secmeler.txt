@@ -58,3 +58,8 @@
 2026-12-24 | söz | Carl Gustav Jung, Anılar, Düşler, Düşünceler (kendi çevirimiz) | Yalnızlık, insanın etrafında kimse olmamasından gelmez
 2026-12-24 | şiir | Özdemir Asaf, Lavinia | Sana gitme demeyeceğim, Üşüyorsun ceketimi al
 2026-12-24 | bilgi | Tarihte bugün, Apollo 8 Dünya'nın Doğuşu fotoğrafı 1968 | Bin dokuz yüz altmış sekizde, yirmi dört Aralık'ta
+2026-12-25 | söz | Ziya Paşa, Terkib-i Bent | Âyinesi iştir kişinin lafa bakılmaz
+2026-12-25 | söz | William James, Hayat Yaşamaya Değer mi? 1895 (kendi çevirimiz) | Hayattan korkma. Hayatın yaşamaya değer olduğuna inan
+2026-12-25 | söz | Charles Dickens, Bir Noel Şarkısı (kendi çevirimiz) | Noel'i yüreğimde onurlandıracağım
+2026-12-25 | şiir | Emily Dickinson, Umut tüyleri olan şeydir (kendi çevirimiz) | Umut, tüyleri olan şeydir, Ruhun dalına konar
+2026-12-25 | bilgi | Tarihte bugün, İmparator Taişo öldü, Şova dönemi başladı 1926 | Bin dokuz yüz yirmi altıda, yirmi beş Aralık'ta
