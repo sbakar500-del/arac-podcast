@@ -63,3 +63,7 @@
 2026-12-25 | söz | Charles Dickens, Bir Noel Şarkısı (kendi çevirimiz) | Noel'i yüreğimde onurlandıracağım
 2026-12-25 | şiir | Emily Dickinson, Umut tüyleri olan şeydir (kendi çevirimiz) | Umut, tüyleri olan şeydir, Ruhun dalına konar
 2026-12-25 | bilgi | Tarihte bugün, İmparator Taişo öldü, Şova dönemi başladı 1926 | Bin dokuz yüz yirmi altıda, yirmi beş Aralık'ta
+2026-12-26 | söz | Henry David Thoreau, Walden 1854 (kendi çevirimiz) | İnsanların çoğu sessiz bir umutsuzluk içinde yaşar
+2026-12-26 | söz | Helen Keller, İyimserlik 1903 (kendi çevirimiz) | Dünya acıyla dolu olsa da, o acının üstesinden gelmekle
+2026-12-26 | şiir | Pir Sultan Abdal, Dostun Bir Gülü Yaralar Beni | Şu kanlı zalımın ettiği işler
+2026-12-26 | bilgi | Tarihte bugün, Curie'ler radyumu açıkladı 1898 | Bin sekiz yüz doksan sekizde, yirmi altı Aralık'ta
