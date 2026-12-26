@@ -67,3 +67,7 @@
 2026-12-26 | söz | Helen Keller, İyimserlik 1903 (kendi çevirimiz) | Dünya acıyla dolu olsa da, o acının üstesinden gelmekle
 2026-12-26 | şiir | Pir Sultan Abdal, Dostun Bir Gülü Yaralar Beni | Şu kanlı zalımın ettiği işler
 2026-12-26 | bilgi | Tarihte bugün, Curie'ler radyumu açıkladı 1898 | Bin sekiz yüz doksan sekizde, yirmi altı Aralık'ta
+2026-12-27 | söz | Aristoteles, Nikomakhos'a Etik 2. kitap (kendi çevirimiz) | Kızmak herkesin harcıdır, kolaydır
+2026-12-27 | söz | Anne Frank, Hatıra Defteri 15 Temmuz 1944 (kendi çevirimiz) | Bütün ideallerimden vazgeçmemiş olmam bir mucize
+2026-12-27 | şiir | Orhan Veli Kanık, İstanbul'u Dinliyorum | İstanbul'u dinliyorum, gözlerim kapalı
+2026-12-27 | bilgi | Tarihte bugün, Darwin Beagle ile yola çıktı 1831 | Bin sekiz yüz otuz birde bugün, yani tam yüz doksan beş
