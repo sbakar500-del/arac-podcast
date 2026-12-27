@@ -71,3 +71,7 @@
 2026-12-27 | söz | Anne Frank, Hatıra Defteri 15 Temmuz 1944 (kendi çevirimiz) | Bütün ideallerimden vazgeçmemiş olmam bir mucize
 2026-12-27 | şiir | Orhan Veli Kanık, İstanbul'u Dinliyorum | İstanbul'u dinliyorum, gözlerim kapalı
 2026-12-27 | bilgi | Tarihte bugün, Darwin Beagle ile yola çıktı 1831 | Bin sekiz yüz otuz birde bugün, yani tam yüz doksan beş
+2026-12-28 | söz | La Rochefoucauld, Düşünceler ve Ahlak Özdeyişleri 19 (kendi çevirimiz) | Hepimiz, başkalarının felaketlerine katlanacak kadar güçlüyüz
+2026-12-28 | söz | William Shakespeare, Macbeth 4. perde 3. sahne (kendi çevirimiz) | Kederine söz ver. Konuşmayan acı
+2026-12-28 | şiir | Dadaloğlu, Yüce Dağdan Aşan Yollar Bizimdir | Kalktı göç eyledi Avşar elleri, Ağır ağır giden eller bizimdir
+2026-12-28 | bilgi | Tarihte bugün, Lümyer kardeşlerin ilk paralı halka açık film gösterimi 1895 | Bin sekiz yüz doksan beşte bugün
