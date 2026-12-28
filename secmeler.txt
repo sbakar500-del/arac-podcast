@@ -75,3 +75,7 @@
 2026-12-28 | söz | William Shakespeare, Macbeth 4. perde 3. sahne (kendi çevirimiz) | Kederine söz ver. Konuşmayan acı
 2026-12-28 | şiir | Dadaloğlu, Yüce Dağdan Aşan Yollar Bizimdir | Kalktı göç eyledi Avşar elleri, Ağır ağır giden eller bizimdir
 2026-12-28 | bilgi | Tarihte bugün, Lümyer kardeşlerin ilk paralı halka açık film gösterimi 1895 | Bin sekiz yüz doksan beşte bugün
+2026-12-29 | söz | Sabahattin Ali, İçimizdeki Şeytan | İyilik demek kimseye kötülüğü dokunmamak değil
+2026-12-29 | söz | Oğuz Atay, Tehlikeli Oyunlar | Kelimeler... Kelimeler albayım, bazı anlamlara gelmiyor
+2026-12-29 | şiir | Yunus Emre, Dertli Dolap | Benim adım dertli dolap, Suyum akar yalap yalap
+2026-12-29 | bilgi | Tarihte bugün, Feynman'ın Aşağıda Bolca Yer Var konuşması 1959 | Bin dokuz yüz elli dokuzda bugün, fizikçi
