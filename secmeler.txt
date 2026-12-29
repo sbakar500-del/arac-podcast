@@ -79,3 +79,7 @@
 2026-12-29 | söz | Oğuz Atay, Tehlikeli Oyunlar | Kelimeler... Kelimeler albayım, bazı anlamlara gelmiyor
 2026-12-29 | şiir | Yunus Emre, Dertli Dolap | Benim adım dertli dolap, Suyum akar yalap yalap
 2026-12-29 | bilgi | Tarihte bugün, Feynman'ın Aşağıda Bolca Yer Var konuşması 1959 | Bin dokuz yüz elli dokuzda bugün, fizikçi
+2026-12-30 | söz | Lao Tsu, Tao Te Çing 33. bölüm (Legge çevirisinden, kendi çevirimiz) | Başkalarını yenen güçlüdür, kendini yenen ise kudretlidir
+2026-12-30 | söz | Seneca, Lucilius'a Mektuplar 1. mektup (kendi çevirimiz) | Bugünün işine sarıl, yarına o kadar muhtaç kalmazsın
+2026-12-30 | şiir | Nazım Hikmet, Saat 21-22 Şiirleri 24 Eylül 1945 | En güzel deniz: henüz gidilmemiş olanıdır
+2026-12-30 | bilgi | Tarihte bugün, Tokyo'da Ueno-Asakusa metrosu (Ginza hattı) açıldı 1927 | Tarihte bugün, bin dokuz yüz yirmi yedide
