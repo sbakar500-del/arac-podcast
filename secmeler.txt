@@ -83,3 +83,7 @@
 2026-12-30 | söz | Seneca, Lucilius'a Mektuplar 1. mektup (kendi çevirimiz) | Bugünün işine sarıl, yarına o kadar muhtaç kalmazsın
 2026-12-30 | şiir | Nazım Hikmet, Saat 21-22 Şiirleri 24 Eylül 1945 | En güzel deniz: henüz gidilmemiş olanıdır
 2026-12-30 | bilgi | Tarihte bugün, Tokyo'da Ueno-Asakusa metrosu (Ginza hattı) açıldı 1927 | Tarihte bugün, bin dokuz yüz yirmi yedide
+2026-12-31 | söz | Ralph Waldo Emerson, Toplum ve Yalnızlık - İşler ve Günler 1870 (kendi çevirimiz) | Yüreğine yaz ki her gün, yılın en güzel günüdür
+2026-12-31 | söz | Victor Hugo, Sefiller 5. cilt (kendi çevirimiz) | Sevmek ya da sevmiş olmak, bu yeter
+2026-12-31 | şiir | Ömer Hayyam, Rubailer 7. dörtlük (Fitzgerald çevirisinden, kendi çevirimiz) | Gel, doldur kadehi, baharın ateşinde
+2026-12-31 | bilgi | Tarihte bugün, Edison akkor ampulü Menlo Park'ta halka gösterdi 1879 | Tarihte bugün, bin sekiz yüz yetmiş dokuzda
