@@ -87,3 +87,7 @@
 2026-12-31 | söz | Victor Hugo, Sefiller 5. cilt (kendi çevirimiz) | Sevmek ya da sevmiş olmak, bu yeter
 2026-12-31 | şiir | Ömer Hayyam, Rubailer 7. dörtlük (Fitzgerald çevirisinden, kendi çevirimiz) | Gel, doldur kadehi, baharın ateşinde
 2026-12-31 | bilgi | Tarihte bugün, Edison akkor ampulü Menlo Park'ta halka gösterdi 1879 | Tarihte bugün, bin sekiz yüz yetmiş dokuzda
+2027-01-01 | söz | Benjamin Franklin, Poor Richard's Almanack Aralık 1755 (kendi çevirimiz) | Kusurlarınla savaşta, komşularınla barışta ol
+2027-01-01 | söz | Halil Cibran, Ermiş - Neşe ve Keder Üzerine (kendi çevirimiz) | Neşen, maskesi düşmüş kederindir
+2027-01-01 | şiir | Ahmet Haşim, O Belde - Göl Saatleri 1921 | Denizlerden, Esen bu ince havâ saçlarınla eğlensin
+2027-01-01 | bilgi | Tarihte bugün, Japonya güneş takvimine geçti 1873 ve Türkiye miladi takvimi kullanmaya başladı 1926 | Japonya, bin sekiz yüz yetmiş üçte bugün
