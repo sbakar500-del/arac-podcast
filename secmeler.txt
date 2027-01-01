@@ -91,3 +91,7 @@
 2027-01-01 | söz | Halil Cibran, Ermiş - Neşe ve Keder Üzerine (kendi çevirimiz) | Neşen, maskesi düşmüş kederindir
 2027-01-01 | şiir | Ahmet Haşim, O Belde - Göl Saatleri 1921 | Denizlerden, Esen bu ince havâ saçlarınla eğlensin
 2027-01-01 | bilgi | Tarihte bugün, Japonya güneş takvimine geçti 1873 ve Türkiye miladi takvimi kullanmaya başladı 1926 | Japonya, bin sekiz yüz yetmiş üçte bugün
+2027-01-02 | söz | Samuel Beckett, En Kötüye Doğru (Worstward Ho) 1983 (kendi çevirimiz) | Hep denedin. Hep yenildin. Fark etmez
+2027-01-02 | söz | C. S. Lewis, Bir Kederin Gözlemi (A Grief Observed) 1961 (kendi çevirimiz) | Keder hâlâ korku gibi geliyor
+2027-01-02 | şiir | Robert Frost, Karlı Bir Akşam Ormanın Kıyısında Durmak 1923 son dörtlük (kendi çevirimiz) | Orman güzel, karanlık ve derin
+2027-01-02 | bilgi | Tarihte bugün, Luna 1 fırlatıldı, Ay'ı ıskalayıp Güneş yörüngesine giren ilk araç 1959 | Tarihte bugün, bin dokuz yüz elli dokuzda
